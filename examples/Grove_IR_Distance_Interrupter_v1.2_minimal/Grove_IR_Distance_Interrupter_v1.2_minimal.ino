@@ -1,3 +1,5 @@
+// minimal Beispiel für den Infrarot Näherungs-Schalter.
+// für eine Anleitung schaue in die readme.md Datei.
 
 void setup()  {
     Serial.begin(9600);
