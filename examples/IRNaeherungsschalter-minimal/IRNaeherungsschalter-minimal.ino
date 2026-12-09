@@ -16,7 +16,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Grove_IR_Distance_Interrupter_v1.2_minimal.ino");
+    Serial.println("IRNaeherungsschalter-minimal.ino");
 
     // der Sensor ist ein Eingang
     pinMode(sensorPin, INPUT);
