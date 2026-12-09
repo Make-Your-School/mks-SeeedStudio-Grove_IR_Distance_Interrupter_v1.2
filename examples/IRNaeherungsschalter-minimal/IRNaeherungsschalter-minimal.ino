@@ -1,5 +1,6 @@
 // minimal Beispiel für den Infrarot Näherungs-Schalter.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_IR_Distance_Interrupter_v1.2
 
 // Pin, an dem der Sensor angeschlossen ist
 const int sensorPin = 6;
